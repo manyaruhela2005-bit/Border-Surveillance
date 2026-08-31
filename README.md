@@ -177,3 +177,34 @@ Detected events and alerts can be recorded for later review and analysis.
 ### Incident Replay
 
 Security incidents can be reviewed using the recorded footage surrounding the event, including the configured pre-event and post-event duration.
+
+## Project Structure
+
+```text
+Border-Surveillance/
+├── backend/        # Backend API and server-side logic
+├── frontend/       # Frontend user interface
+├── docker/         # Docker-related configuration
+├── models/         # AI model files
+├── nginx/          # Nginx configuration
+├── runs/           # Trained model outputs and inference files
+├── scripts/        # Utility and automation scripts
+├── weights/        # Model weights
+├── Dockerfile.api
+├── Dockerfile.frontend
+├── Dockerfile.worker
+├── docker-compose.yml
+├── docker-compose.gpu.yml
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+## Important Notes
+
+- The project is designed for AI-based surveillance and threat detection.
+- Large training datasets are intentionally excluded from the GitHub repository.
+- Required inference model weights are included in the repository through Git LFS where applicable.
+- Configure the required environment variables before running the application.
+- GPU acceleration can be used on supported NVIDIA systems.
+- The system can be extended for CCTV, edge devices, and multi-site surveillance deployments.
