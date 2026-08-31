@@ -62,11 +62,12 @@ Activate it on Windows:
 venv\Scripts\activate
 ```
 
-Install the required Python packages:
+Install the backend Python dependencies:
 
 ```bash
+cd backend
 pip install -r requirements.txt
-```
+cd ..
 
 ## AI Models
 
