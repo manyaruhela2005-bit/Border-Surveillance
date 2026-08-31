@@ -53,3 +53,15 @@ Create and activate a Python virtual environment:
 
 ```bash
 python -m venv venv
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
