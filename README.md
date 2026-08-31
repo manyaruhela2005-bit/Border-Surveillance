@@ -65,10 +65,11 @@ venv\Scripts\activate
 Install the backend Python dependencies:
 
 ```bash
+```bash
 cd backend
 pip install -r requirements.txt
 cd ..
-
+```
 ## AI Models
 
 The system uses trained and pre-trained AI models for detection, tracking, and face recognition.
