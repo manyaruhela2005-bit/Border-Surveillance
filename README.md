@@ -109,3 +109,31 @@ models/w600k_r50.onnx
 Used for extracting facial features and performing face recognition.
 
 > Training datasets are not included in the GitHub repository. The trained model weights required for inference are included.
+
+## Running the Project
+
+The project can be run using Docker Compose.
+
+### Using Docker Compose
+
+Make sure Docker Desktop is installed and running.
+
+From the project root directory:
+
+```bash
+docker compose up --build
+```
+
+For NVIDIA GPU-enabled systems:
+
+```bash
+docker compose -f docker-compose.gpu.yml up --build
+```
+
+To stop the application:
+
+```bash
+docker compose down
+```
+
+The Docker Compose configuration starts the required services for the application.
