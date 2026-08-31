@@ -46,3 +46,10 @@ Incident Logging & Replay
 ```bash
 git clone https://github.com/manyaruhela2005-bit/Border-Surveillance.git
 cd Border-Surveillance
+
+### 2. Install Dependencies
+
+Create and activate a Python virtual environment:
+
+```bash
+python -m venv venv
