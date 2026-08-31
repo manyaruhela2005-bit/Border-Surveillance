@@ -137,3 +137,43 @@ docker compose down
 ```
 
 The Docker Compose configuration starts the required services for the application.
+
+## Testing
+
+The system can be tested using supported camera, video, or image inputs depending on the enabled surveillance module.
+
+### Human Detection
+
+The trained human detection model detects people in the surveillance feed and generates bounding boxes around detected humans.
+
+### Human Tracking
+
+Detected humans can be tracked across consecutive frames to maintain consistent tracking identities.
+
+### Face Detection
+
+The face detection model identifies faces present in the surveillance input.
+
+### Face Recognition
+
+The face recognition model extracts facial features and can be used to match detected faces with the available face database.
+
+### Vehicle Detection & Classification
+
+The system detects vehicles and classifies them according to the supported vehicle categories.
+
+### Virtual Fence / Restricted Zone
+
+A restricted zone can be defined in the surveillance area. When a tracked person enters the configured zone, the system can generate a security alert.
+
+### Real-Time Alerts
+
+Security alerts are generated when configured detection rules or threat conditions are triggered.
+
+### Event Logging
+
+Detected events and alerts can be recorded for later review and analysis.
+
+### Incident Replay
+
+Security incidents can be reviewed using the recorded footage surrounding the event, including the configured pre-event and post-event duration.
