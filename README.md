@@ -46,24 +46,6 @@ Incident Logging & Replay
 ```bash
 git clone https://github.com/manyaruhela2005-bit/Border-Surveillance.git
 cd Border-Surveillance
-
-### 2. Install Dependencies
-
-Create and activate a Python virtual environment:
-
-```bash
-python -m venv venv
-
-Activate it on Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Install the required Python packages:
-
-```bash
-pip install -r requirements.txt
 ```
 
 ### 2. Install Dependencies
@@ -95,6 +77,7 @@ The system uses trained and pre-trained AI models for detection, tracking, and f
 **Model:** `best.onnx`
 
 **Location:**
+
 ```text
 runs/detect/runs/human_detection/crowdhuman/weights/best.onnx
 ```
@@ -106,6 +89,7 @@ Used to detect humans in surveillance images, videos, or camera streams.
 **Model:** `best.pt`
 
 **Location:**
+
 ```text
 runs/detect/runs/face_detection/wider_face-2/weights/best.pt
 ```
@@ -117,6 +101,7 @@ Used to detect faces in surveillance footage.
 **Model:** `w600k_r50.onnx`
 
 **Location:**
+
 ```text
 models/w600k_r50.onnx
 ```
