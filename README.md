@@ -38,3 +38,11 @@ Real-Time Alert
 Command & Control  
 ↓  
 Incident Logging & Replay
+
+## Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/manyaruhela2005-bit/Border-Surveillance.git
+cd Border-Surveillance
