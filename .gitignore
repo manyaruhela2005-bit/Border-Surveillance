@@ -159,3 +159,5 @@ e2e-results/
 backend/dataset/crowdhuman/
 
 WIDER_train/
+
+models/buffalo_l.zip
