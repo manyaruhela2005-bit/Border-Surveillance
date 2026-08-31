@@ -1,0 +1,40 @@
+# AI-Powered Grid Surveillance
+
+AI-based surveillance and threat detection system designed for critical infrastructure and multi-site security monitoring.
+
+## Features
+
+- Human Detection
+- Human Tracking
+- Vehicle Detection & Classification
+- Face Detection
+- ANPR / Number Plate Recognition
+- Virtual Fence / Restricted-Zone Detection
+- Suspicious Activity Detection
+- Night-Time Movement Detection
+- Real-Time Alerts
+- Event Logging
+- Existing CCTV Integration
+- Command & Control Integration
+- Remote / Multi-Site Deployment
+- Database
+- Offline / Edge Operation
+- Risk Scoring Engine
+- Incident Replay — 10 sec before + event + 10 sec after
+- Explainable Alerts
+
+## Core Flow
+
+CCTV / Sensors  
+↓  
+AI Detection & Tracking  
+↓  
+Risk Scoring  
+↓  
+Threat Classification  
+↓  
+Real-Time Alert  
+↓  
+Command & Control  
+↓  
+Incident Logging & Replay
