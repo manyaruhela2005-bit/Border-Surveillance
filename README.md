@@ -208,3 +208,39 @@ Border-Surveillance/
 - Configure the required environment variables before running the application.
 - GPU acceleration can be used on supported NVIDIA systems.
 - The system can be extended for CCTV, edge devices, and multi-site surveillance deployments.
+
+  ### Model Test Commands
+
+The following test scripts are included in the backend for validating the main computer vision modules.
+
+#### Human Detection
+
+```bash
+python backend/test_human_detection.py
+```
+
+Opens the camera feed and detects humans in real time.
+
+#### Face Detection
+
+```bash
+python backend/test_face_detection.py
+```
+
+Opens the camera feed and detects faces in real time.
+
+#### Face Recognition
+
+```bash
+python backend/test_face_recognition.py
+```
+
+Runs the face recognition pipeline using the configured face recognition model.
+
+#### Human Tracking
+
+```bash
+python backend/test_tracking.py
+```
+
+Opens the camera feed and tracks detected people across frames.
