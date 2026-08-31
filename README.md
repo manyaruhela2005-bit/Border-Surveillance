@@ -85,3 +85,42 @@ Install the required Python packages:
 ```bash
 pip install -r requirements.txt
 ```
+
+## AI Models
+
+The system uses trained and pre-trained AI models for detection, tracking, and face recognition.
+
+### Human Detection
+
+**Model:** `best.onnx`
+
+**Location:**
+```text
+runs/detect/runs/human_detection/crowdhuman/weights/best.onnx
+```
+
+Used to detect humans in surveillance images, videos, or camera streams.
+
+### Face Detection
+
+**Model:** `best.pt`
+
+**Location:**
+```text
+runs/detect/runs/face_detection/wider_face-2/weights/best.pt
+```
+
+Used to detect faces in surveillance footage.
+
+### Face Recognition
+
+**Model:** `w600k_r50.onnx`
+
+**Location:**
+```text
+models/w600k_r50.onnx
+```
+
+Used for extracting facial features and performing face recognition.
+
+> Training datasets are not included in the GitHub repository. The trained model weights required for inference are included.
